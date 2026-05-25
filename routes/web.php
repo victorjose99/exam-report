@@ -7,6 +7,7 @@ use Illuminate\Support\Facades\Route;
 // });
 
 use App\Http\Controllers\ExamController;
+Route::redirect('/', '/reports');
 
 Route::get('/reports', [ExamController::class, 'index']);
 
