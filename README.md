@@ -1,0 +1,1 @@
+# RUN migrations and seeders to create and populate datas to users and exams table.
